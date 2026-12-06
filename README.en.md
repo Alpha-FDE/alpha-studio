@@ -13,14 +13,13 @@
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=Closed--Source&labelColor=333333&color=666666" />
   <img alt="Category" src="https://img.shields.io/static/v1?label=category&message=AI--Visual--Studio&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
 </p>
 
 ---
 
-> **Closed-Source Product Showcase**: This repository is a public product showcase for **Alpha Studio**, a closed-source commercial product maintained privately by [AlphaFDE (Alpha Frontier Deployment Engineering)](https://github.com/Alpha-FDE). No proprietary business source code is published here.
+> **Overview**: **Alpha Studio** is built and maintained by [AlphaFDE (Alpha Frontier Deployment Engineering)](https://github.com/Alpha-FDE), offering enterprise deployment and custom AI visual workflows for e-commerce and brand teams.
 
 ![Alpha Studio Commercial Visual UI](assets/preview.png)
 

@@ -13,14 +13,13 @@
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=Closed--Source&labelColor=333333&color=666666" />
   <img alt="Category" src="https://img.shields.io/static/v1?label=category&message=AI--Visual--Studio&labelColor=333333&color=666666" />
   <img alt="Org" src="https://img.shields.io/static/v1?label=org&message=AlphaFDE&labelColor=333333&color=666666" />
 </p>
 
 ---
 
-> **闭源商业产品说明**：本仓库为 **Alpha Studio** 闭源商业产品的公开展示与说明页，核心源码由 [AlphaFDE（阿尔法前沿部署服务）](https://github.com/Alpha-FDE) 私有维护，本仓库不包含业务源代码。
+> **产品说明**：**Alpha Studio** 由 [AlphaFDE（阿尔法前沿部署服务）](https://github.com/Alpha-FDE) 打造与维护，面向电商与品牌团队提供企业级部署及 AI 视觉定制化交付服务。
 
 ![Alpha Studio 智能商拍工作台界面](assets/preview.png)
 
